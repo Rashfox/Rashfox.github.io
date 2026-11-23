@@ -42,6 +42,18 @@ const REPOSITORIES = [
         linkText: "GitHub"
     },
     {
+        name: "Notch Desktop",
+        desc: "Bring the Dynamic Island / Notch experience to your desktop! A lightweight, customizable desktop widget for quick media controls, system status, and notifications.",
+        lang: "C# / .NET",
+        langColor: "#239120",
+        stars: 1,
+        badgeType: "public",
+        category: "ai-desktop",
+        meme: "🏝️ 'Gak perlu beli MacBook belasan juta buat ngerasain Dynamic Island, cukup ngoding jembatan C# .NET 10 di Windows.'",
+        url: "https://rashfox.github.io/Notch-Desktop",
+        linkText: "Web"
+    },
+    {
         name: "pkl-fw",
         desc: "Sistem informasi pengelolaan PKL (Praktek Kerja Lapangan) modern berbasis Laravel Framework & JavaScript.",
         lang: "Laravel / JS",
