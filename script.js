@@ -114,6 +114,18 @@ const REPOSITORIES = [
         linkText: "GitHub"
     },
     {
+        name: "botgram",
+        desc: "Aplikasi berbasis Node.js untuk otomatisasi aktivitas Instagram.",
+        lang: "Node.js / Playwright",
+        langColor: "#339933",
+        stars: 1,
+        badgeType: "public",
+        category: "sys-tools",
+        meme: "💤 'Bot tetap aktif kerja di jam operasional, admin bisa istirahat dengan tenang.'",
+        url: "https://github.com/Rashfox/botgram",
+        linkText: "GitHub"
+    },
+    {
         name: "Rockyou",
         desc: "Wordlist repository & security analysis tools untuk audit kekuatan kata sandi pengguna.",
         lang: "Security / Wordlist",
